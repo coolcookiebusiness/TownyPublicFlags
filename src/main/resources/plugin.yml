@@ -1,0 +1,9 @@
+name: TownyPublicFlags
+version: 1.0.0
+main: me.coolcookie.publicflags.PublicFlags
+api-version: '1.21'
+depend: [Towny]
+permissions:
+  townypublicflags.use:
+    description: Open the town permissions menus. Also requires towny.command.town.set.perm.
+    default: true
